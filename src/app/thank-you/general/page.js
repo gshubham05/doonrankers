@@ -31,9 +31,9 @@ export default function ThankYouPage() {
           <p style={{ color:'rgba(255,255,255,.8)', fontSize:'clamp(15px,2vw,18px)', lineHeight:1.6, marginBottom:8 }}>
             Our academic counselor will contact you within <strong style={{ color:'#fff' }}>30 minutes</strong> to confirm your your course demo class slot.
           </p>
-          <p style={{ color:'#64748B', fontSize:14, marginBottom:34 }}>📞 Expect a call from <strong style={{ color:'rgba(255,255,255,.7)' }}>+91-9876543210</strong></p>
+          <p style={{ color:'#64748B', fontSize:14, marginBottom:34 }}>📞 Expect a call from <strong style={{ color:'rgba(255,255,255,.7)' }}>+91-9837218345</strong></p>
           <div style={{ display:'flex', gap:16, justifyContent:'center', flexWrap:'wrap' }}>
-            <a href="https://wa.me/919876543210?text=Hi!%20I%20just%20booked%20a%20free%20demo.%20Please%20confirm%20my%20slot." target="_blank" rel="noreferrer"
+            <a href="https://wa.me/919837218345?text=Hi!%20I%20just%20booked%20a%20free%20demo.%20Please%20confirm%20my%20slot." target="_blank" rel="noreferrer"
               style={{ display:'inline-flex', alignItems:'center', gap:10, padding:'15px 34px', background:'linear-gradient(135deg,#25D366,#128C7E)', color:'#fff', borderRadius:50, fontFamily:'Sora,sans-serif', fontWeight:700, fontSize:15, textDecoration:'none', boxShadow:'0 8px 30px rgba(37,211,102,.4)' }}>
               💬 Chat on WhatsApp Now
             </a>

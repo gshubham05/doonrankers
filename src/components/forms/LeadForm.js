@@ -31,7 +31,7 @@ export default function LeadForm({ board = '', title = 'Book My FREE Demo Class'
     }
 
     const msg = `Hi DoonAcademy! 🎓\n\nI'd like to book a FREE Demo Class.\n\n👤 Name: ${form.name}\n📚 Class: ${form.class}\n🏫 Board: ${form.board}\n📖 Subject: ${form.subject || 'All Subjects'}\n📞 Phone: ${form.phone}\n\nPlease confirm my demo slot. Thank you!`;
-    const waUrl = `https://wa.me/919876543210?text=${encodeURIComponent(msg)}`;
+    const waUrl = `https://wa.me/9837218345?text=${encodeURIComponent(msg)}`;
 
     setTimeout(() => {
       window.open(waUrl, '_blank');
@@ -112,7 +112,7 @@ export default function LeadForm({ board = '', title = 'Book My FREE Demo Class'
           {/* Phone */}
           <div>
             <label style={{ fontSize: 13, fontWeight: 600, color: '#334155', fontFamily: 'Sora,sans-serif', display: 'block', marginBottom: 6 }}>Phone Number *</label>
-            <input type="tel" placeholder="+91 98765 43210" value={form.phone}
+            <input type="tel" placeholder="+91 9837218345" value={form.phone}
               onChange={e => { setForm({ ...form, phone: e.target.value }); setErrors({ ...errors, phone: '' }); }}
               style={inp('phone')}
               onFocus={e => { e.target.style.borderColor = '#1E6BFF'; e.target.style.boxShadow = '0 0 0 3px rgba(30,107,255,.12)'; }}
@@ -130,7 +130,7 @@ export default function LeadForm({ board = '', title = 'Book My FREE Demo Class'
 
       <div style={{ marginTop: 16, textAlign: 'center' }}>
         <div style={{ fontSize: 13, color: '#64748B', marginBottom: 10 }}>Or connect directly</div>
-        <a href="https://wa.me/919876543210?text=Hi%21%20I%20want%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noreferrer"
+        <a href="https://wa.me/9837218345?text=Hi%21%20I%20want%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noreferrer"
           style={{ display: 'inline-flex', alignItems: 'center', gap: 8, padding: '10px 20px', background: '#25D366', color: '#fff', borderRadius: 50, fontSize: 14, fontWeight: 600, fontFamily: 'Sora,sans-serif', textDecoration: 'none' }}>
           💬 Chat on WhatsApp
         </a>

@@ -2,7 +2,7 @@ import { SITE } from '@/lib/constants';
 
 export const metadata = {
   title: 'Contact DoonAcademy | Coaching Institute Dehradun | Call or WhatsApp',
-  description: "Contact DoonAcademy – Dehradun's best coaching institute. Visit us at Rajpur Road, call +91-9876543210, or WhatsApp for instant response. Book free demo today!",
+  description: "Contact DoonAcademy – Dehradun's best coaching institute. Visit us at Rajpur Road, call +91-9837218345, or WhatsApp for instant response. Book free demo today!",
   alternates: { canonical: 'https://www.doonacademy.in/contact' },
 };
 
@@ -37,7 +37,7 @@ export default function ContactPage() {
                   <div style={{ flex:1 }}>
                     <div style={{ fontFamily:'Sora', fontWeight:700, fontSize:15, color:'#0A1628', marginBottom:4 }}>WhatsApp (Instant Response)</div>
                     <div style={{ fontSize:13, color:'#64748B', marginBottom:14 }}>Reply within 5 minutes during business hours</div>
-                    <a href="https://wa.me/919876543210?text=Hi%20DoonAcademy!%20I%20have%20a%20question." target="_blank" rel="noreferrer" style={{ display:'inline-flex', alignItems:'center', gap:6, padding:'9px 18px', background:'#25D366', color:'#fff', borderRadius:50, fontSize:13, fontWeight:600, fontFamily:'Sora', textDecoration:'none' }}>Chat Now →</a>
+                    <a href="https://wa.me/919837218345?text=Hi%20DoonAcademy!%20I%20have%20a%20question." target="_blank" rel="noreferrer" style={{ display:'inline-flex', alignItems:'center', gap:6, padding:'9px 18px', background:'#25D366', color:'#fff', borderRadius:50, fontSize:13, fontWeight:600, fontFamily:'Sora', textDecoration:'none' }}>Chat Now →</a>
                   </div>
                 </div>
               </div>
@@ -73,7 +73,7 @@ export default function ContactPage() {
                   <label style={{ fontSize:13, fontWeight:600, color:'#334155', fontFamily:'Sora', display:'block', marginBottom:6 }}>Your Query</label>
                   <textarea placeholder="Tell us about your child class, board, subjects, and requirements..." rows={5} className="form-input" style={{ resize:'vertical' }} />
                 </div>
-                <a href="https://wa.me/919876543210?text=Hi%20DoonAcademy!%20I%20have%20a%20query%20about%20coaching.%20Please%20get%20back%20to%20me." target="_blank" rel="noreferrer" className="btn-blue" style={{ justifyContent:'center', fontSize:15, padding:14 }}>📨 Send via WhatsApp</a>
+                <a href="https://wa.me/919837218345?text=Hi%20DoonAcademy!%20I%20have%20a%20query%20about%20coaching.%20Please%20get%20back%20to%20me." target="_blank" rel="noreferrer" className="btn-blue" style={{ justifyContent:'center', fontSize:15, padding:14 }}>📨 Send via WhatsApp</a>
                 <p style={{ textAlign:'center', fontSize:12, color:'#94A3B8' }}>🔒 Your information is completely secure</p>
               </div>
             </div>

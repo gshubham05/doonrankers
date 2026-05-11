@@ -34,7 +34,7 @@ export default function FAQSection() {
             <div style={{ fontFamily:'Sora', fontWeight:700, fontSize:17, color:'#0A1628', marginBottom:8 }}>Still have questions? 🤔</div>
             <p style={{ color:'#64748B', fontSize:14, marginBottom:16 }}>Our counselors are available 9 AM – 8 PM, 7 days a week.</p>
             <div style={{ display:'flex', gap:12, justifyContent:'center', flexWrap:'wrap' }}>
-              <a href="tel:+919876543210" className="btn-blue" style={{ padding:'11px 24px', fontSize:14 }}>📞 Call Us</a>
+              <a href="tel:+919837218345" className="btn-blue" style={{ padding:'11px 24px', fontSize:14 }}>📞 Call Us</a>
               <a href="/contact" className="btn-outline" style={{ padding:'10px 24px', fontSize:14 }}>Send a Message</a>
             </div>
           </div>

@@ -74,7 +74,7 @@ export default function HeroSection() {
 
             <div style={{ display:'flex', gap:14, flexWrap:'wrap', marginBottom:40 }}>
               <Link href="/free-demo" className="btn-blue">🎓 Book Free Demo Class</Link>
-              <a href="https://wa.me/919876543210?text=Hi!%20I%20want%20to%20know%20more%20about%20DoonAcademy." target="_blank" rel="noreferrer" className="btn-green">💬 WhatsApp Now</a>
+              <a href="https://wa.me/919837218345?text=Hi!%20I%20want%20to%20know%20more%20about%20DoonAcademy." target="_blank" rel="noreferrer" className="btn-green">💬 WhatsApp Now</a>
             </div>
 
             <div style={{ display:'flex', gap:20, flexWrap:'wrap' }}>

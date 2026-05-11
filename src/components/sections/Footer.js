@@ -24,7 +24,7 @@ export default function Footer() {
               <div key={c.t} style={{ display:'flex', gap:8, fontSize:13, color:'#94A3B8', marginBottom:8 }}><span>{c.ic}</span><span>{c.t}</span></div>
             ))}
             <div style={{ display:'flex', gap:10, marginTop:18 }}>
-              {[{h:SITE.instagram,l:'📸'},{h:SITE.youtube,l:'▶️'},{h:SITE.facebook,l:'👍'},{h:'https://wa.me/919876543210',l:'💬'}].map(s => (
+              {[{h:SITE.instagram,l:'📸'},{h:SITE.youtube,l:'▶️'},{h:SITE.facebook,l:'👍'},{h:'https://wa.me/919837218345',l:'💬'}].map(s => (
                 <a key={s.l} href={s.h} target="_blank" rel="noreferrer" style={{ width:36, height:36, borderRadius:10, background:'rgba(255,255,255,.07)', border:'1px solid rgba(255,255,255,.1)', display:'flex', alignItems:'center', justifyContent:'center', fontSize:15, textDecoration:'none' }}>{s.l}</a>
               ))}
             </div>
@@ -58,7 +58,7 @@ export default function Footer() {
             <div style={{ padding:18, background:'rgba(37,211,102,.1)', borderRadius:14, border:'1px solid rgba(37,211,102,.2)' }}>
               <div style={{ fontFamily:'Sora', fontWeight:600, fontSize:13, color:'#fff', marginBottom:6 }}>💬 Quick Connect</div>
               <p style={{ fontSize:12, color:'#94A3B8', marginBottom:12, lineHeight:1.6 }}>Get instant answers about admissions and demo classes.</p>
-              <a href="https://wa.me/919876543210" target="_blank" rel="noreferrer" style={{ display:'flex', alignItems:'center', justifyContent:'center', gap:8, padding:'9px', background:'#25D366', color:'#fff', borderRadius:10, fontSize:13, fontWeight:600, fontFamily:'Sora', textDecoration:'none' }}>WhatsApp Now</a>
+              <a href="https://wa.me/919837218345" target="_blank" rel="noreferrer" style={{ display:'flex', alignItems:'center', justifyContent:'center', gap:8, padding:'9px', background:'#25D366', color:'#fff', borderRadius:10, fontSize:13, fontWeight:600, fontFamily:'Sora', textDecoration:'none' }}>WhatsApp Now</a>
             </div>
           </div>
         </div>

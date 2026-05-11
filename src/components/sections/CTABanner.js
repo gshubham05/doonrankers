@@ -15,7 +15,7 @@ export default function CTABanner() {
         </p>
         <div style={{ display:'flex', gap:16, justifyContent:'center', flexWrap:'wrap' }}>
           <Link href="/free-demo" style={{ padding:'16px 40px', background:'#fff', color:'#1E6BFF', borderRadius:50, fontFamily:'Sora,sans-serif', fontWeight:700, fontSize:16, textDecoration:'none', boxShadow:'0 8px 30px rgba(0,0,0,.2)' }}>🎓 Book Free Demo Now</Link>
-          <a href="https://wa.me/919876543210?text=Hi!%20I%20want%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noreferrer" className="btn-green">💬 Chat on WhatsApp</a>
+          <a href="https://wa.me/9837218345?text=Hi!%20I%20want%20to%20book%20a%20free%20demo%20class." target="_blank" rel="noreferrer" className="btn-green">💬 Chat on WhatsApp</a>
         </div>
         <div style={{ display:'flex', justifyContent:'center', gap:24, marginTop:26, flexWrap:'wrap' }}>
           {['✅ 100% Free','⚡ Instant Confirmation','📱 Online or Offline'].map(t => (

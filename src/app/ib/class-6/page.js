@@ -93,7 +93,7 @@ export default function Page() {
                 </div>
                 <div style={{ display:'flex', gap:14, flexWrap:'wrap' }}>
                   <Link href="/free-demo" className="btn-blue">🎓 Book Free Demo</Link>
-                  <a href="tel:+919876543210" className="btn-outline">📞 Call Now</a>
+                  <a href="tel:+919837218345" className="btn-outline">📞 Call Now</a>
                 </div>
               </div>
               {/* Form */}
@@ -200,7 +200,7 @@ export default function Page() {
             <p style={{ color:'rgba(255,255,255,.75)', fontSize:16, marginBottom:32 }}>Experience our {BOARD.name} Class 6 teaching — completely free, zero obligation.</p>
             <div style={{ display:'flex', gap:16, justifyContent:'center', flexWrap:'wrap' }}>
               <Link href="/free-demo" className="btn-blue" style={{ background:'#fff', color:'#1E6BFF', boxShadow:'0 8px 30px rgba(0,0,0,.2)' }}>🎓 Book Free Demo</Link>
-              <a href="https://wa.me/919876543210?text=Hi%20DoonAcademy!%20I%20want%20to%20book%20a%20free%20demo%20for%20IB%20Class%206." target="_blank" rel="noreferrer" className="btn-green">💬 WhatsApp Now</a>
+              <a href="https://wa.me/919837218345?text=Hi%20DoonAcademy!%20I%20want%20to%20book%20a%20free%20demo%20for%20IB%20Class%206." target="_blank" rel="noreferrer" className="btn-green">💬 WhatsApp Now</a>
             </div>
           </div>
         </section>
